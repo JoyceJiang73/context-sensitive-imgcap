@@ -2,7 +2,8 @@
 
 This directory contains experimental design materials, anonymized participant data, and computational analyses supporting the paper:
 
-**Informational Cues Mitigate Heuristic Bias in Evaluating Context-Sensitive AI Image Captions**
+*Informational Cues Mitigate Heuristic Bias in Evaluating Context-Sensitive AI Image Captions*  
+
 Yanru Jiang, Rick Dale, and Hongjing Lu (2026)
 
 The materials document two human-subject experiments examining how informational context shapes audience evaluations of AI-generated image captions.
@@ -10,10 +11,15 @@ The materials document two human-subject experiments examining how informational
 ## Directory Structure
 
 Computational_Analysis/
+
 Exp1_Design/
+
 Exp2_Design/
+
 Exp1_Analysis/
+
 Exp2_Analysis/
+
 README.md
 
 ---

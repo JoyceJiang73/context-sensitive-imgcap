@@ -2,7 +2,7 @@
 
 This directory contains experimental design materials, anonymized participant data, and computational analyses supporting the paper:
 
-*Informational Cues Mitigate Heuristic Bias in Evaluating Context-Sensitive AI Image Captions*  
+***Informational Cues Mitigate Heuristic Bias in Evaluating Context-Sensitive AI Image Captions***  
 
 Yanru Jiang, Rick Dale, and Hongjing Lu (2026)
 
@@ -19,8 +19,6 @@ Exp2_Design/
 Exp1_Analysis/
 
 Exp2_Analysis/
-
-README.md
 
 ---
 
@@ -82,9 +80,9 @@ This directory contains supporting scripts and notebooks used for aggregated ana
 
 ### Statistical Modeling
 - `Exp1_logit.R`  
-  Logistic regression analysis for **Experiment 1**, used to replicate **Figure 4**, reporting coefficients of linguistic and informational features.
+  Logistic regression analysis of human responses and caption ground-truth features for **Experiment 1**, used to replicate **Figure 4**, reporting coefficients of linguistic and informational features.
 - `Exp2_logit.R`  
-  Logistic regression analysis for **Experiment 2**, used to replicate **Figure 6**, reporting coefficients of linguistic and informational features.
+  Logistic regression analysis comparing caption features generated under three different conditions in **Experiment 2**, used to replicate **Figure 6**, reporting coefficients of linguistic and informational features.
 
 These scripts implement the full preprocessing, model fitting, and coefficient extraction pipeline reported in the manuscript.
 
